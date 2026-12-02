@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:05:02.191414+07:00",
+  "updatedAt": "2026-12-02T09:31:33.006364+07:00",
   "timezone": "Asia/Bangkok",
   "horizonMonths": 12,
   "instagram": {
@@ -14,9 +14,9 @@
       "status": "ok",
       "coverage": "Published event dates",
       "pagesChecked": 1,
-      "eventsFound": 23,
+      "eventsFound": 22,
       "errors": [],
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "rootSuccess": true
     },
     {
@@ -29,7 +29,7 @@
       "pagesChecked": 8,
       "eventsFound": 7,
       "errors": [],
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "rootSuccess": true
     },
     {
@@ -40,9 +40,9 @@
       "status": "ok",
       "coverage": "Published event dates",
       "pagesChecked": 26,
-      "eventsFound": 16,
+      "eventsFound": 20,
       "errors": [],
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "rootSuccess": true
     },
     {
@@ -55,7 +55,7 @@
       "pagesChecked": 1,
       "eventsFound": 229,
       "errors": [],
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "rootSuccess": true
     },
     {
@@ -68,7 +68,7 @@
       "pagesChecked": 1,
       "eventsFound": 73,
       "errors": [],
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "rootSuccess": true
     },
     {
@@ -79,9 +79,9 @@
       "status": "ok",
       "coverage": "Dated booking schedule; rolling four-week discovery",
       "pagesChecked": 2,
-      "eventsFound": 39,
+      "eventsFound": 33,
       "errors": [],
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "rootSuccess": true
     },
     {
@@ -94,7 +94,7 @@
       "pagesChecked": 8,
       "eventsFound": 61,
       "errors": [],
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "rootSuccess": true
     },
     {
@@ -116,7 +116,7 @@
           "error": "No structured events found; source may need a parser update"
         }
       ],
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "rootSuccess": true
     },
     {
@@ -129,7 +129,7 @@
       "pagesChecked": 1,
       "eventsFound": 5,
       "errors": [],
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "rootSuccess": true
     },
     {
@@ -151,7 +151,7 @@
           "error": "HTTP Error 403: Forbidden"
         }
       ],
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "rootSuccess": true
     },
     {
@@ -164,228 +164,11 @@
       "pagesChecked": 15,
       "eventsFound": 14,
       "errors": [],
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "rootSuccess": true
     }
   ],
   "events": [
-    {
-      "id": "ebd3ccce0c1e5c8f",
-      "title": "Jungle Party",
-      "category": "parties",
-      "start": "2026-12-01T00:00:00+07:00",
-      "end": null,
-      "dateOnly": true,
-      "location": "Escobar, Koh Tao",
-      "summary": "Party at Escobar, Koh Tao.",
-      "url": "https://junglekohtao.com/party-calendar/",
-      "sourceId": "jungle-calendar",
-      "sourceName": "Jungle Koh Tao · Island party calendar",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "61924807ec8e756d",
-      "title": "Ashtanga",
-      "category": "wellness",
-      "start": "2026-12-01T09:30:00+07:00",
-      "end": "2026-12-01T10:45:00+07:00",
-      "dateOnly": false,
-      "location": "Blue Chitta, Koh Tao",
-      "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "b228d1e7f12c10f8",
-      "title": "Morning Flow Yoga",
-      "category": "wellness",
-      "start": "2026-12-01T10:00:00+07:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "The Studio @ Ocean Sound, Koh Tao",
-      "summary": "Wellness session at The Studio @ Ocean Sound, Koh Tao.",
-      "url": "https://todo.today/koh-tao/2026/12/01/morning-flow-yoga-169",
-      "sourceId": "todo-today",
-      "sourceName": "Todo Today · Koh Tao",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "d384694bb9e8e81c",
-      "title": "Vinyasa",
-      "category": "wellness",
-      "start": "2026-12-01T11:30:00+07:00",
-      "end": "2026-12-01T12:30:00+07:00",
-      "dateOnly": false,
-      "location": "Blue Chitta, Koh Tao",
-      "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "18ec6b3572f41e7a",
-      "title": "Moon Salutations Yoga",
-      "category": "wellness",
-      "start": "2026-12-01T17:00:00+07:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "The Studio @ Ocean Sound, Koh Tao",
-      "summary": "Wellness session at The Studio @ Ocean Sound, Koh Tao.",
-      "url": "https://todo.today/koh-tao/2026/12/01/moon-salutations-yoga",
-      "sourceId": "todo-today",
-      "sourceName": "Todo Today · Koh Tao",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "797ae48cbc385813",
-      "title": "Hatha",
-      "category": "wellness",
-      "start": "2026-12-01T17:45:00+07:00",
-      "end": "2026-12-01T18:45:00+07:00",
-      "dateOnly": false,
-      "location": "Blue Chitta, Koh Tao",
-      "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "7f3d32f792482995",
-      "title": "Jam Jar Open Mic",
-      "category": "live-music",
-      "start": "2026-12-01T19:00:00+07:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Choppers, Sairee, Koh Tao",
-      "summary": "Live music at Choppers, Sairee, Koh Tao.",
-      "url": "https://www.chopperskohtao.com/events-on-koh-tao/",
-      "sourceId": "choppers",
-      "sourceName": "Choppers · Pub crawl, open mic & quiz",
-      "sourceKind": "organizer",
-      "schedule": "weekly-program",
-      "note": null,
-      "checkedAt": "2026-11-26T15:18:18.925233+07:00",
-      "personallyTested": false,
-      "stale": true
-    },
-    {
-      "id": "5704f50374d02121",
-      "title": "Candlelit Yin & Nidra",
-      "category": "wellness",
-      "start": "2026-12-01T19:15:00+07:00",
-      "end": "2026-12-01T20:30:00+07:00",
-      "dateOnly": false,
-      "location": "Blue Chitta, Koh Tao",
-      "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "07755e086a72b44e",
-      "title": "Wild Ones",
-      "category": "parties",
-      "start": "2026-12-01T22:00:00+07:00",
-      "end": "2026-12-02T04:00:00+07:00",
-      "dateOnly": false,
-      "location": "Escobar, Koh Tao",
-      "summary": "Party at Escobar, Koh Tao.",
-      "url": "https://www.kohtaoescobar.com/buy/wild-ones-dec1",
-      "sourceId": "escobar",
-      "sourceName": "Koh Tao Escobar",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "bc9da2f99f5ea9e7",
-      "title": "Escobar Party: Wild Ones",
-      "category": "parties",
-      "start": "2026-12-01T22:00:00+07:00",
-      "end": "2026-12-02T04:00:00+07:00",
-      "dateOnly": false,
-      "location": "Escobar Koh Tao, Koh Tao",
-      "summary": "Party at Escobar Koh Tao, Koh Tao.",
-      "url": "https://todo.today/koh-tao/2026/12/01/escobar-party-jungle-rave-with-5-dj-stages-fire-show-rodeo-ride",
-      "sourceId": "todo-today",
-      "sourceName": "Todo Today · Koh Tao",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "40a6bbdd0d611c9c",
-      "title": "Sunrise Yoga",
-      "category": "wellness",
-      "start": "2026-12-02T06:30:00+07:00",
-      "end": "2026-12-02T07:30:00+07:00",
-      "dateOnly": false,
-      "location": "Different location: High the Moon viewpoint, Koh Tao",
-      "summary": "Wellness session at Different location: High the Moon viewpoint, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "2bba9d83b21c0832",
-      "title": "Meditation & Breathing",
-      "category": "wellness",
-      "start": "2026-12-02T08:00:00+07:00",
-      "end": "2026-12-02T08:50:00+07:00",
-      "dateOnly": false,
-      "location": "Blue Chitta, Koh Tao",
-      "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
     {
       "id": "b5f45690a7cb6c7f",
       "title": "Ashtanga",
@@ -401,7 +184,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -419,7 +202,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -437,7 +220,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -455,7 +238,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -473,7 +256,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -491,7 +274,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -509,7 +292,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -546,7 +329,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -564,7 +347,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -582,7 +365,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -600,7 +383,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -618,7 +401,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -636,7 +419,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -654,7 +437,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -672,7 +455,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -709,7 +492,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -727,7 +510,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -745,7 +528,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -763,7 +546,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -781,7 +564,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -799,7 +582,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -817,7 +600,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -835,7 +618,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -853,25 +636,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "24d0476bfbf0753e",
-      "title": "2 Day Freediving Intro",
-      "category": "sports",
-      "start": "2026-12-04T12:30:00+07:00",
-      "end": "2026-12-04T15:30:00+07:00",
-      "dateOnly": false,
-      "location": "Blue Chitta, Koh Tao",
-      "summary": "Activity at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -889,7 +654,25 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "24d0476bfbf0753e",
+      "title": "2 Day Freediving Intro",
+      "category": "sports",
+      "start": "2026-12-04T12:30:00+07:00",
+      "end": "2026-12-04T15:30:00+07:00",
+      "dateOnly": false,
+      "location": "Blue Chitta, Koh Tao",
+      "summary": "Activity at Blue Chitta, Koh Tao.",
+      "url": "https://bluechitta.com/schedule/",
+      "sourceId": "blue-chitta",
+      "sourceName": "Blue Chitta · Classes & activities",
+      "sourceKind": "organizer",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -907,7 +690,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -925,7 +708,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -943,7 +726,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -961,7 +744,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -998,7 +781,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1016,7 +799,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1053,7 +836,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1071,7 +854,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1089,7 +872,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1107,7 +890,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1125,7 +908,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1143,7 +926,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1161,7 +944,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1179,7 +962,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1197,7 +980,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1215,7 +998,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1233,7 +1016,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1251,7 +1034,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1269,7 +1052,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1287,7 +1070,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1305,7 +1088,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1323,7 +1106,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1341,7 +1124,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1359,7 +1142,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1377,7 +1160,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1395,7 +1178,7 @@
       "sourceKind": "organizer",
       "schedule": "weekly-program",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1413,7 +1196,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1450,7 +1233,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1468,7 +1251,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1486,7 +1269,43 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "8b832544d77940ed",
+      "title": "Vinyasa Yoga",
+      "category": "wellness",
+      "start": "2026-12-07T10:00:00+07:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "The Studio @ Ocean Sound, Koh Tao",
+      "summary": "Wellness session at The Studio @ Ocean Sound, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/07/vinyasa-yoga-1211",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "4707cb3d867e3e33",
+      "title": "Hatha Yoga",
+      "category": "wellness",
+      "start": "2026-12-07T17:00:00+07:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "The Studio @ Ocean Sound, Koh Tao",
+      "summary": "Wellness session at The Studio @ Ocean Sound, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/07/hatha-yoga-2097",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1507,6 +1326,96 @@
       "checkedAt": "2026-11-26T15:18:18.925233+07:00",
       "personallyTested": false,
       "stale": true
+    },
+    {
+      "id": "30687b0f84420bb3",
+      "title": "Yin & Yang Yoga",
+      "category": "wellness",
+      "start": "2026-12-07T18:30:00+07:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "The Studio @ Ocean Sound, Koh Tao",
+      "summary": "Wellness session at The Studio @ Ocean Sound, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/07/yin-yang-yoga-38",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "c2a256ad7c3774ba",
+      "title": "Morning Flow Yoga",
+      "category": "wellness",
+      "start": "2026-12-08T10:00:00+07:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "The Studio @ Ocean Sound, Koh Tao",
+      "summary": "Wellness session at The Studio @ Ocean Sound, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/08/morning-flow-yoga-171",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "8280a8efeb4dbaae",
+      "title": "Vinyasa Yoga",
+      "category": "wellness",
+      "start": "2026-12-08T11:30:00+07:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "The Studio @ Ocean Sound, Koh Tao",
+      "summary": "Wellness session at The Studio @ Ocean Sound, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/08/vinyasa-yoga-1215",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "bfd3e1349f99fe9b",
+      "title": "WildNWavy: Boat Party Around Koh Tao",
+      "category": "parties",
+      "start": "2026-12-08T12:30:00+07:00",
+      "end": "2026-12-08T18:30:00+07:00",
+      "dateOnly": false,
+      "location": "Revolution Hostel Koh Tao, Koh Tao",
+      "summary": "Party at Revolution Hostel Koh Tao, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/08/wildnwavy-boat-party-around-koh-tao-3",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "bcaa6c0c5e99183d",
+      "title": "Moon Salutations Yoga",
+      "category": "wellness",
+      "start": "2026-12-08T17:00:00+07:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "The Studio @ Ocean Sound, Koh Tao",
+      "summary": "Wellness session at The Studio @ Ocean Sound, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/08/moon-salutations-yoga-1",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
+      "personallyTested": false
     },
     {
       "id": "3162f8d7008a9029",
@@ -1542,7 +1451,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1560,7 +1469,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1578,7 +1487,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1596,7 +1505,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1652,7 +1561,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1670,7 +1579,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1726,7 +1635,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1744,7 +1653,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1762,7 +1671,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1780,7 +1689,7 @@
       "sourceKind": "organizer",
       "schedule": "weekly-program",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1836,7 +1745,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1873,7 +1782,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1891,7 +1800,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1909,7 +1818,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1946,7 +1855,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -1983,7 +1892,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2039,7 +1948,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2057,7 +1966,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": "Organizer date and time fields disagree. Confirm start time with the organizer.",
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2075,7 +1984,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2093,7 +2002,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2111,7 +2020,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2129,7 +2038,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2147,7 +2056,7 @@
       "sourceKind": "organizer",
       "schedule": "weekly-program",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2184,7 +2093,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2240,7 +2149,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2258,7 +2167,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2295,7 +2204,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2313,7 +2222,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2331,7 +2240,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2349,7 +2258,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2367,7 +2276,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2385,7 +2294,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2403,7 +2312,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2421,7 +2330,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2439,7 +2348,7 @@
       "sourceKind": "organizer",
       "schedule": "weekly-program",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2457,7 +2366,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": "Organizer date and time fields disagree. Confirm start time with the organizer.",
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2475,7 +2384,7 @@
       "sourceKind": "organizer",
       "schedule": "weekly-program",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2493,7 +2402,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2511,7 +2420,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2529,7 +2438,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2547,7 +2456,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2565,7 +2474,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2583,7 +2492,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2601,7 +2510,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2619,7 +2528,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2637,7 +2546,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2655,7 +2564,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2673,7 +2582,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2691,7 +2600,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2709,7 +2618,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2727,7 +2636,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2745,7 +2654,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2763,7 +2672,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2781,7 +2690,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2799,7 +2708,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2817,7 +2726,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2835,7 +2744,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2853,7 +2762,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2871,7 +2780,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2889,7 +2798,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2907,7 +2816,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2925,7 +2834,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2943,7 +2852,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2961,7 +2870,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2979,7 +2888,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -2997,7 +2906,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3015,7 +2924,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3033,7 +2942,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3051,7 +2960,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3069,7 +2978,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3087,7 +2996,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3105,7 +3014,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3123,7 +3032,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3141,7 +3050,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3159,7 +3068,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3177,7 +3086,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3195,7 +3104,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3213,7 +3122,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3231,7 +3140,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3249,7 +3158,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3267,7 +3176,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3285,7 +3194,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3303,7 +3212,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3321,7 +3230,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3339,7 +3248,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3357,7 +3266,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3375,7 +3284,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3393,7 +3302,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3411,7 +3320,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3429,7 +3338,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3447,7 +3356,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3465,7 +3374,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3483,7 +3392,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3501,7 +3410,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3519,7 +3428,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3537,7 +3446,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3555,7 +3464,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3573,7 +3482,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3591,7 +3500,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3609,7 +3518,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3627,7 +3536,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3645,7 +3554,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3663,7 +3572,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3681,7 +3590,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3699,7 +3608,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3717,7 +3626,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3735,7 +3644,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3753,7 +3662,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3771,7 +3680,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3789,7 +3698,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3807,7 +3716,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3825,7 +3734,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3843,7 +3752,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3861,7 +3770,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3879,7 +3788,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3897,7 +3806,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3915,7 +3824,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3933,7 +3842,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3951,7 +3860,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3969,7 +3878,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -3987,7 +3896,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4005,7 +3914,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4023,7 +3932,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4041,7 +3950,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4059,7 +3968,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4077,7 +3986,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4095,7 +4004,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4113,7 +4022,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4131,7 +4040,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4149,7 +4058,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4167,7 +4076,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4185,7 +4094,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4203,7 +4112,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4221,7 +4130,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4239,7 +4148,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4257,7 +4166,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4275,7 +4184,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4293,7 +4202,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4311,7 +4220,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4329,7 +4238,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4347,7 +4256,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4365,7 +4274,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4383,7 +4292,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4401,7 +4310,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4419,7 +4328,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4437,7 +4346,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4455,7 +4364,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4473,7 +4382,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4491,7 +4400,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4509,7 +4418,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4527,7 +4436,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4545,7 +4454,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4563,7 +4472,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4581,7 +4490,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4599,7 +4508,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4617,7 +4526,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4635,7 +4544,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4653,7 +4562,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4671,7 +4580,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4689,7 +4598,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4707,7 +4616,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4725,7 +4634,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4743,7 +4652,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4761,7 +4670,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4779,7 +4688,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4797,7 +4706,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4815,7 +4724,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4833,7 +4742,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4851,7 +4760,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4869,7 +4778,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4887,7 +4796,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4905,7 +4814,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4923,7 +4832,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4941,7 +4850,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4959,7 +4868,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4977,7 +4886,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -4995,7 +4904,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5013,7 +4922,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5031,7 +4940,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5049,7 +4958,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5067,7 +4976,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5085,7 +4994,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5103,7 +5012,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5121,7 +5030,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5139,7 +5048,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5157,7 +5066,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5175,7 +5084,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5193,7 +5102,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5211,7 +5120,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5229,7 +5138,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5247,7 +5156,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5265,7 +5174,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5283,7 +5192,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5301,7 +5210,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5319,7 +5228,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5337,7 +5246,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5355,7 +5264,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5373,7 +5282,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5391,7 +5300,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5409,7 +5318,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5427,7 +5336,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5445,7 +5354,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5463,7 +5372,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5481,7 +5390,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5499,7 +5408,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5517,7 +5426,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5535,7 +5444,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5553,7 +5462,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5571,7 +5480,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5589,7 +5498,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5607,7 +5516,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5625,7 +5534,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5643,7 +5552,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5661,7 +5570,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5679,7 +5588,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5697,7 +5606,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5715,7 +5624,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5733,7 +5642,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5751,7 +5660,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5769,7 +5678,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5787,7 +5696,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5805,7 +5714,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5823,7 +5732,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5841,7 +5750,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5859,7 +5768,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5877,7 +5786,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5895,7 +5804,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5913,7 +5822,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5931,7 +5840,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5949,7 +5858,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5967,7 +5876,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -5985,7 +5894,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6003,7 +5912,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6021,7 +5930,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6039,7 +5948,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6057,7 +5966,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6075,7 +5984,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6093,7 +6002,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6111,7 +6020,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6129,7 +6038,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6147,7 +6056,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6165,7 +6074,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6183,7 +6092,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6201,7 +6110,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6219,7 +6128,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6237,7 +6146,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6255,7 +6164,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6273,7 +6182,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6291,7 +6200,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6309,7 +6218,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6327,7 +6236,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6345,7 +6254,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6363,7 +6272,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6381,7 +6290,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6399,7 +6308,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6417,7 +6326,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     },
     {
@@ -6435,7 +6344,25 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-01T09:05:02.191414+07:00",
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "447c010858bfeccf",
+      "title": "Secret Party",
+      "category": "parties",
+      "start": "2027-12-02T00:00:00+07:00",
+      "end": null,
+      "dateOnly": true,
+      "location": "Karma Bar, Koh Tao",
+      "summary": "Party at Karma Bar, Koh Tao.",
+      "url": "https://junglekohtao.com/party-calendar/",
+      "sourceId": "jungle-calendar",
+      "sourceName": "Jungle Koh Tao · Island party calendar",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-02T09:31:33.006364+07:00",
       "personallyTested": false
     }
   ]
