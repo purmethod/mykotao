@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:34:24.255747+07:00",
+  "updatedAt": "2026-12-07T03:31:32.476477+07:00",
   "timezone": "Asia/Bangkok",
   "horizonMonths": 12,
   "instagram": {
@@ -16,7 +16,7 @@
       "pagesChecked": 1,
       "eventsFound": 22,
       "errors": [],
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "rootSuccess": true
     },
     {
@@ -29,7 +29,7 @@
       "pagesChecked": 8,
       "eventsFound": 7,
       "errors": [],
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "rootSuccess": true
     },
     {
@@ -39,31 +39,27 @@
       "kind": "calendar",
       "status": "partial",
       "coverage": "Published event dates",
-      "pagesChecked": 36,
-      "eventsFound": 25,
+      "pagesChecked": 34,
+      "eventsFound": 24,
       "errors": [
         {
-          "url": "https://phangan.events/events/leo-beach-music-festival-2026-12-13/?nd=1&nd_ics=1",
-          "error": "Remote end closed connection without response"
-        },
-        {
-          "url": "https://phangan.events/events/leo-beach-music-festival-2026-12-22/?nd=1&nd_ics=1",
-          "error": "<urlopen error [Errno 104] Connection reset by peer>"
-        },
-        {
-          "url": "https://phangan.events/events/leo-beach-music-festival-2026-12-29/?nd=1&nd_ics=1",
-          "error": "<urlopen error [Errno 104] Connection reset by peer>"
-        },
-        {
-          "url": "https://phangan.events/events/hii-festival-2026-12-19/?nd=1&nd_ics=1",
-          "error": "<urlopen error [Errno 104] Connection reset by peer>"
-        },
-        {
           "url": "https://phangan.events/events/christmas-eve-gone-wild-2026-12-24/?nd=1&nd_ics=1",
-          "error": "<urlopen error [Errno 104] Connection reset by peer>"
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://phangan.events/events/secret-jungle-party-christmas-party/?nd=1&nd_ics=1",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://phangan.events/events/midnight-in-the-jungle-nye-countdown-2026-12-31/?nd=1&nd_ics=1",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "url": "https://phangan.events/events/secret-party-new-years-eve-2027-jungle-party/?nd=1&nd_ics=1",
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ],
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "rootSuccess": true
     },
     {
@@ -74,9 +70,9 @@
       "status": "ok",
       "coverage": "Explicit party dates published through 2027; secondary calendar",
       "pagesChecked": 1,
-      "eventsFound": 233,
+      "eventsFound": 237,
       "errors": [],
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "rootSuccess": true
     },
     {
@@ -89,7 +85,7 @@
       "pagesChecked": 1,
       "eventsFound": 69,
       "errors": [],
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "rootSuccess": true
     },
     {
@@ -99,10 +95,10 @@
       "kind": "organizer",
       "status": "ok",
       "coverage": "Dated booking schedule; rolling four-week discovery",
-      "pagesChecked": 3,
-      "eventsFound": 53,
+      "pagesChecked": 2,
+      "eventsFound": 50,
       "errors": [],
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "rootSuccess": true
     },
     {
@@ -113,9 +109,9 @@
       "status": "ok",
       "coverage": "Published Koh Tao channel, including local studios and venues; rolling two-week discovery",
       "pagesChecked": 8,
-      "eventsFound": 63,
+      "eventsFound": 108,
       "errors": [],
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "rootSuccess": true
     },
     {
@@ -137,7 +133,7 @@
           "error": "No structured events found; source may need a parser update"
         }
       ],
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "rootSuccess": true
     },
     {
@@ -150,7 +146,7 @@
       "pagesChecked": 1,
       "eventsFound": 5,
       "errors": [],
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "rootSuccess": true
     },
     {
@@ -172,7 +168,7 @@
           "error": "HTTP Error 403: Forbidden"
         }
       ],
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "rootSuccess": true
     },
     {
@@ -183,121 +179,13 @@
       "status": "ok",
       "coverage": "Dated Koh Tao event listings and original ticket links",
       "pagesChecked": 21,
-      "eventsFound": 20,
+      "eventsFound": 19,
       "errors": [],
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "rootSuccess": true
     }
   ],
   "events": [
-    {
-      "id": "465efed1a63377fc",
-      "title": "Jungle Party",
-      "category": "parties",
-      "start": "2026-12-06T00:00:00+07:00",
-      "end": null,
-      "dateOnly": true,
-      "location": "Escobar, Koh Tao",
-      "summary": "Party at Escobar, Koh Tao.",
-      "url": "https://junglekohtao.com/party-calendar/",
-      "sourceId": "jungle-calendar",
-      "sourceName": "Jungle Koh Tao · Island party calendar",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "58398d256397f69d",
-      "title": "Pilates Full Body (AC Class)",
-      "category": "community",
-      "start": "2026-12-06T17:00:00+07:00",
-      "end": "2026-12-06T17:45:00+07:00",
-      "dateOnly": false,
-      "location": "Koh Tao Yoga, Koh Tao",
-      "summary": "Community event at Koh Tao Yoga, Koh Tao.",
-      "url": "https://todo.today/koh-tao/2026/12/06/pilates-full-body-ac-class-9",
-      "sourceId": "todo-today",
-      "sourceName": "Todo Today · Koh Tao",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "c64eba4dc7e21b18",
-      "title": "Beach Cleanup",
-      "category": "conservation",
-      "start": "2026-12-06T17:30:00+07:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Koh Tao — meeting point with Black Turtle Conservation",
-      "summary": "Conservation event at Koh Tao — meeting point with Black Turtle Conservation.",
-      "url": "https://www.blackturtleconservation.com/community/",
-      "sourceId": "black-turtle",
-      "sourceName": "Black Turtle Conservation",
-      "sourceKind": "organizer",
-      "schedule": "weekly-program",
-      "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "82ceeffcf303be1f",
-      "title": "Hatha",
-      "category": "wellness",
-      "start": "2026-12-06T17:45:00+07:00",
-      "end": "2026-12-06T18:45:00+07:00",
-      "dateOnly": false,
-      "location": "Blue Chitta, Koh Tao",
-      "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "280bff4b3b756af3",
-      "title": "Sunset Yoga",
-      "category": "wellness",
-      "start": "2026-12-06T18:00:00+07:00",
-      "end": "2026-12-06T19:00:00+07:00",
-      "dateOnly": false,
-      "location": "Koh Tao Yoga, Koh Tao",
-      "summary": "Wellness session at Koh Tao Yoga, Koh Tao.",
-      "url": "https://todo.today/koh-tao/2026/12/06/sunset-yoga-164",
-      "sourceId": "todo-today",
-      "sourceName": "Todo Today · Koh Tao",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "c64d56cb35d9cbb0",
-      "title": "Candlelit Yin & Nidra",
-      "category": "wellness",
-      "start": "2026-12-06T19:15:00+07:00",
-      "end": "2026-12-06T20:30:00+07:00",
-      "dateOnly": false,
-      "location": "Blue Chitta, Koh Tao",
-      "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
-      "personallyTested": false
-    },
     {
       "id": "4f6fa0f79ea15360",
       "title": "Jungle Fever",
@@ -313,43 +201,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "2b85335f29bce3bb",
-      "title": "Escobar Party: Jungle Fever",
-      "category": "parties",
-      "start": "2026-12-06T22:00:00+07:00",
-      "end": "2026-12-07T04:00:00+07:00",
-      "dateOnly": false,
-      "location": "Escobar Koh Tao, Koh Tao",
-      "summary": "Party at Escobar Koh Tao, Koh Tao.",
-      "url": "https://todo.today/koh-tao/2026/12/06/escobar-party-jungle-rave-with-5-stages-fire-show-rodeo-ride-2",
-      "sourceId": "todo-today",
-      "sourceName": "Todo Today · Koh Tao",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "3e0f05368a4541da",
-      "title": "Sunrise Yoga",
-      "category": "wellness",
-      "start": "2026-12-07T06:30:00+07:00",
-      "end": "2026-12-07T07:30:00+07:00",
-      "dateOnly": false,
-      "location": "Different location: High the Moon viewpoint, Koh Tao",
-      "summary": "Wellness session at Different location: High the Moon viewpoint, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -361,13 +213,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -385,7 +237,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -403,7 +255,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -415,13 +267,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -439,7 +291,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -451,13 +303,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -475,7 +327,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -493,7 +345,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -505,13 +357,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -529,7 +381,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -547,7 +399,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -559,13 +411,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -583,7 +435,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -595,13 +447,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -619,25 +471,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "e74f8884d18d7745",
-      "title": "1 Day Discovery Course",
-      "category": "sports",
-      "start": "2026-12-08T09:00:00+07:00",
-      "end": "2026-12-08T13:00:00+07:00",
-      "dateOnly": false,
-      "location": "Blue Chitta, Koh Tao",
-      "summary": "Activity at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -649,13 +483,31 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Activity at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "e74f8884d18d7745",
+      "title": "1 Day Discovery Course",
+      "category": "sports",
+      "start": "2026-12-08T09:00:00+07:00",
+      "end": "2026-12-08T13:00:00+07:00",
+      "dateOnly": false,
+      "location": "Blue Chitta, Koh Tao",
+      "summary": "Activity at Blue Chitta, Koh Tao.",
+      "url": "https://bluechitta.com/schedule/",
+      "sourceId": "blue-chitta",
+      "sourceName": "Blue Chitta · Classes & activities",
+      "sourceKind": "organizer",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -673,7 +525,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -685,13 +537,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -709,7 +561,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -721,13 +573,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -745,7 +597,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -763,7 +615,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -781,7 +633,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -799,7 +651,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -811,13 +663,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -835,7 +687,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -847,13 +699,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -871,7 +723,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -889,7 +741,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -907,7 +759,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -919,13 +771,13 @@
       "dateOnly": false,
       "location": "Different location: High the Moon viewpoint, Koh Tao",
       "summary": "Wellness session at Different location: High the Moon viewpoint, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -937,13 +789,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -961,7 +813,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -979,7 +831,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -991,13 +843,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1015,7 +867,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1027,13 +879,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1045,13 +897,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Retreat at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1063,13 +915,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Activity at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1081,13 +933,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1105,7 +957,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1123,7 +975,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1141,7 +993,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1153,13 +1005,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1177,7 +1029,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1195,7 +1047,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1207,13 +1059,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1231,7 +1083,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1249,7 +1101,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1261,13 +1113,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1285,7 +1137,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1297,13 +1149,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Activity at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1321,7 +1173,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1333,13 +1185,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1357,7 +1209,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1369,13 +1221,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1393,7 +1245,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1411,7 +1263,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1429,7 +1281,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1441,13 +1293,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1465,7 +1317,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1483,7 +1335,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1495,13 +1347,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1519,7 +1371,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1537,7 +1389,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1549,13 +1401,13 @@
       "dateOnly": false,
       "location": "Different location: High the Moon viewpoint, Koh Tao",
       "summary": "Wellness session at Different location: High the Moon viewpoint, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1567,13 +1419,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1591,7 +1443,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1603,13 +1455,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Activity at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1627,7 +1479,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1639,13 +1491,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1663,7 +1515,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1675,13 +1527,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1699,25 +1551,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
-      "personallyTested": false
-    },
-    {
-      "id": "f50a3ed7208c3672",
-      "title": "3 Days · Level 1 Freediving Retreat",
-      "category": "retreats",
-      "start": "2026-12-11T13:00:00+07:00",
-      "end": "2026-12-11T15:30:00+07:00",
-      "dateOnly": false,
-      "location": "Blue Chitta, Koh Tao",
-      "summary": "Retreat at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
-      "sourceId": "blue-chitta",
-      "sourceName": "Blue Chitta · Classes & activities",
-      "sourceKind": "organizer",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1729,13 +1563,31 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Activity at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "f50a3ed7208c3672",
+      "title": "3 Days · Level 1 Freediving Retreat",
+      "category": "retreats",
+      "start": "2026-12-11T13:00:00+07:00",
+      "end": "2026-12-11T15:30:00+07:00",
+      "dateOnly": false,
+      "location": "Blue Chitta, Koh Tao",
+      "summary": "Retreat at Blue Chitta, Koh Tao.",
+      "url": "https://bluechitta.com/schedule/",
+      "sourceId": "blue-chitta",
+      "sourceName": "Blue Chitta · Classes & activities",
+      "sourceKind": "organizer",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1747,13 +1599,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1771,7 +1623,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1789,7 +1641,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1801,13 +1653,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1825,7 +1677,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1843,7 +1695,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1861,7 +1713,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1873,13 +1725,31 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "970e136a1c9acc0c",
+      "title": "Vegetarian Community Dinner & Music Jam",
+      "category": "community",
+      "start": "2026-12-11T19:00:00+07:00",
+      "end": "2026-12-11T21:30:00+07:00",
+      "dateOnly": false,
+      "location": "Prana Cafe, Koh Tao",
+      "summary": "Community event at Prana Cafe, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/11/community-dinner-music-jam-6",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1897,7 +1767,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1915,7 +1785,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1927,13 +1797,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1951,7 +1821,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1963,13 +1833,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Activity at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1987,7 +1857,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -1999,13 +1869,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2023,7 +1893,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2035,13 +1905,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2059,7 +1929,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2077,7 +1947,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2095,7 +1965,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2113,7 +1983,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2125,13 +1995,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2149,7 +2019,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2167,7 +2037,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2179,13 +2049,13 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2197,13 +2067,13 @@
       "dateOnly": false,
       "location": "Different location: High the Moon viewpoint, Koh Tao",
       "summary": "Wellness session at Different location: High the Moon viewpoint, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2215,13 +2085,31 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "64773628f700eb58",
+      "title": "Wake Up Yoga",
+      "category": "wellness",
+      "start": "2026-12-13T08:00:00+07:00",
+      "end": "2026-12-13T09:00:00+07:00",
+      "dateOnly": false,
+      "location": "Koh Tao Yoga, Koh Tao",
+      "summary": "Wellness session at Koh Tao Yoga, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/13/wake-up-yoga-156",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2233,13 +2121,31 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Activity at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "1796fac90e69a268",
+      "title": "Pilates Core and Booty (AC Class)",
+      "category": "community",
+      "start": "2026-12-13T09:15:00+07:00",
+      "end": "2026-12-13T10:00:00+07:00",
+      "dateOnly": false,
+      "location": "Koh Tao Yoga, Koh Tao",
+      "summary": "Community event at Koh Tao Yoga, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/13/pilates-core-and-booty-ac-class-16",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2251,13 +2157,31 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "65563610a45f3bc7",
+      "title": "Vinyasa Yoga",
+      "category": "wellness",
+      "start": "2026-12-13T10:00:00+07:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "The Studio @ Ocean Sound, Koh Tao",
+      "summary": "Wellness session at The Studio @ Ocean Sound, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/13/vinyasa-yoga-1214",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2269,13 +2193,31 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "c2199192c1041d3f",
+      "title": "Pilates Full Body (AC Class)",
+      "category": "community",
+      "start": "2026-12-13T17:00:00+07:00",
+      "end": "2026-12-13T17:45:00+07:00",
+      "dateOnly": false,
+      "location": "Koh Tao Yoga, Koh Tao",
+      "summary": "Community event at Koh Tao Yoga, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/13/pilates-full-body-ac-class-16",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2293,7 +2235,7 @@
       "sourceKind": "organizer",
       "schedule": "weekly-program",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2305,13 +2247,49 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "e40217e86f66a1a6",
+      "title": "Sunset Yoga",
+      "category": "wellness",
+      "start": "2026-12-13T18:00:00+07:00",
+      "end": "2026-12-13T19:00:00+07:00",
+      "dateOnly": false,
+      "location": "Koh Tao Yoga, Koh Tao",
+      "summary": "Wellness session at Koh Tao Yoga, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/13/sunset-yoga-171",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "640530ed6684faab",
+      "title": "Yin & Nidra Yoga",
+      "category": "wellness",
+      "start": "2026-12-13T18:30:00+07:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "The Studio @ Ocean Sound, Koh Tao",
+      "summary": "Wellness session at The Studio @ Ocean Sound, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/13/yin-nidra-yoga-19",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2323,13 +2301,31 @@
       "dateOnly": false,
       "location": "Blue Chitta, Koh Tao",
       "summary": "Wellness session at Blue Chitta, Koh Tao.",
-      "url": "https://bluechitta.com/schedule/?week=2026-12-07",
+      "url": "https://bluechitta.com/schedule/",
       "sourceId": "blue-chitta",
       "sourceName": "Blue Chitta · Classes & activities",
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "d165aef958b1fe97",
+      "title": "Koh Tao Pub Crawl",
+      "category": "community",
+      "start": "2026-12-13T19:30:00+07:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Chopper's Sports Bar, Koh Tao",
+      "summary": "Community event at Chopper's Sports Bar, Koh Tao.",
+      "url": "https://todo.today/koh-tao/2026/12/13/koh-tao-pub-crawl-110",
+      "sourceId": "todo-today",
+      "sourceName": "Todo Today · Koh Tao",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2347,7 +2343,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2365,7 +2361,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2383,7 +2379,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2401,7 +2397,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2419,7 +2415,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2437,7 +2433,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2455,7 +2451,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2473,7 +2469,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2491,7 +2487,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": "Organizer date and time fields disagree. Confirm start time with the organizer.",
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2509,7 +2505,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2527,7 +2523,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2545,7 +2541,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2563,7 +2559,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2581,7 +2577,7 @@
       "sourceKind": "organizer",
       "schedule": "weekly-program",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2599,7 +2595,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2617,7 +2613,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2635,7 +2631,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2653,7 +2649,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2671,7 +2667,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2689,7 +2685,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2707,7 +2703,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2725,7 +2721,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2743,7 +2739,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2761,7 +2757,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2779,7 +2775,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2797,7 +2793,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2815,7 +2811,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2833,7 +2829,7 @@
       "sourceKind": "organizer",
       "schedule": "weekly-program",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2851,7 +2847,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": "Organizer date and time fields disagree. Confirm start time with the organizer.",
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2869,7 +2865,7 @@
       "sourceKind": "organizer",
       "schedule": "weekly-program",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2887,7 +2883,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2905,7 +2901,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2923,7 +2919,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2941,7 +2937,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2959,7 +2955,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2977,7 +2973,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -2995,7 +2991,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3013,7 +3009,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3031,7 +3027,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3049,7 +3045,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3067,7 +3063,25 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "fc59ed6846028d22",
+      "title": "Beach Cleanup",
+      "category": "conservation",
+      "start": "2027-01-03T17:30:00+07:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Koh Tao — meeting point with Black Turtle Conservation",
+      "summary": "Conservation event at Koh Tao — meeting point with Black Turtle Conservation.",
+      "url": "https://www.blackturtleconservation.com/community/",
+      "sourceId": "black-turtle",
+      "sourceName": "Black Turtle Conservation",
+      "sourceKind": "organizer",
+      "schedule": "weekly-program",
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3085,7 +3099,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3103,7 +3117,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3121,7 +3135,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3139,7 +3153,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3157,7 +3171,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3175,7 +3189,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3193,7 +3207,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3211,7 +3225,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3229,7 +3243,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3247,7 +3261,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3265,7 +3279,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3283,7 +3297,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3301,7 +3315,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3319,7 +3333,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3337,7 +3351,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3355,7 +3369,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3373,7 +3387,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3391,7 +3405,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3409,7 +3423,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3427,7 +3441,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3445,7 +3459,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3463,7 +3477,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3481,7 +3495,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3499,7 +3513,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3517,7 +3531,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3535,7 +3549,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3553,7 +3567,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3571,7 +3585,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3589,7 +3603,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3607,7 +3621,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3625,7 +3639,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3643,7 +3657,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3661,7 +3675,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3679,7 +3693,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3697,7 +3711,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3715,7 +3729,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3733,7 +3747,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3751,7 +3765,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3769,7 +3783,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3787,7 +3801,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3805,7 +3819,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3823,7 +3837,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3841,7 +3855,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3859,7 +3873,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3877,7 +3891,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3895,7 +3909,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3913,7 +3927,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3931,7 +3945,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3949,7 +3963,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3967,7 +3981,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -3985,7 +3999,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4003,7 +4017,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4021,7 +4035,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4039,7 +4053,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4057,7 +4071,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4075,7 +4089,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4093,7 +4107,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4111,7 +4125,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4129,7 +4143,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4147,7 +4161,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4165,7 +4179,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4183,7 +4197,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4201,7 +4215,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4219,7 +4233,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4237,7 +4251,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4255,7 +4269,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4273,7 +4287,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4291,7 +4305,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4309,7 +4323,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4327,7 +4341,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4345,7 +4359,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4363,7 +4377,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4381,7 +4395,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4399,7 +4413,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4417,7 +4431,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4435,7 +4449,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4453,7 +4467,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4471,7 +4485,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4489,7 +4503,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4507,7 +4521,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4525,7 +4539,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4543,7 +4557,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4561,7 +4575,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4579,7 +4593,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4597,7 +4611,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4615,7 +4629,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4633,7 +4647,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4651,7 +4665,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4669,7 +4683,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4687,7 +4701,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4705,7 +4719,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4723,7 +4737,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4741,7 +4755,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4759,7 +4773,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4777,7 +4791,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4795,7 +4809,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4813,7 +4827,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4831,7 +4845,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4849,7 +4863,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4867,7 +4881,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4885,7 +4899,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4903,7 +4917,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4921,7 +4935,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4939,7 +4953,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4957,7 +4971,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4975,7 +4989,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -4993,7 +5007,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5011,7 +5025,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5029,7 +5043,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5047,7 +5061,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5065,7 +5079,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5083,7 +5097,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5101,7 +5115,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5119,7 +5133,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5137,7 +5151,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5155,7 +5169,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5173,7 +5187,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5191,7 +5205,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5209,7 +5223,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5227,7 +5241,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5245,7 +5259,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5263,7 +5277,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5281,7 +5295,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5299,7 +5313,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5317,7 +5331,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5335,7 +5349,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5353,7 +5367,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5371,7 +5385,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5389,7 +5403,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5407,7 +5421,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5425,7 +5439,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5443,7 +5457,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5461,7 +5475,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5479,7 +5493,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5497,7 +5511,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5515,7 +5529,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5533,7 +5547,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5551,7 +5565,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5569,7 +5583,7 @@
       "sourceKind": "organizer",
       "schedule": "published-recurrence",
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5587,7 +5601,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5605,7 +5619,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5623,7 +5637,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5641,7 +5655,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5659,7 +5673,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5677,7 +5691,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5695,7 +5709,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5713,7 +5727,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5731,7 +5745,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5749,7 +5763,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5767,7 +5781,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5785,7 +5799,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5803,7 +5817,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5821,7 +5835,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5839,7 +5853,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5857,7 +5871,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5875,7 +5889,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5893,7 +5907,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5911,7 +5925,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5929,7 +5943,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5947,7 +5961,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5965,7 +5979,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -5983,7 +5997,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6001,7 +6015,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6019,7 +6033,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6037,7 +6051,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6055,7 +6069,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6073,7 +6087,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6091,7 +6105,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6109,7 +6123,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6127,7 +6141,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6145,7 +6159,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6163,7 +6177,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6181,7 +6195,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6199,7 +6213,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6217,7 +6231,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6235,7 +6249,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6253,7 +6267,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6271,7 +6285,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6289,7 +6303,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6307,7 +6321,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6325,7 +6339,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6343,7 +6357,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6361,7 +6375,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6379,7 +6393,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6397,7 +6411,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6415,7 +6429,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6433,7 +6447,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6451,7 +6465,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6469,7 +6483,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6487,7 +6501,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6505,7 +6519,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6523,7 +6537,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6541,7 +6555,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6559,7 +6573,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6577,7 +6591,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6595,7 +6609,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6613,7 +6627,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6631,7 +6645,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6649,7 +6663,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6667,7 +6681,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6685,7 +6699,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6703,7 +6717,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6721,7 +6735,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6739,7 +6753,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6757,7 +6771,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6775,7 +6789,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6793,7 +6807,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6811,7 +6825,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6829,7 +6843,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6847,7 +6861,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6865,7 +6879,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6883,7 +6897,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     },
     {
@@ -6901,7 +6915,25 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-06T14:34:24.255747+07:00",
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
+      "personallyTested": false
+    },
+    {
+      "id": "09060dc115051f60",
+      "title": "Leo Beach Music Festival",
+      "category": "parties",
+      "start": "2027-12-07T00:00:00+07:00",
+      "end": null,
+      "dateOnly": true,
+      "location": "Sai Thong Beach, Koh Tao",
+      "summary": "Party at Sai Thong Beach, Koh Tao.",
+      "url": "https://junglekohtao.com/party-calendar/",
+      "sourceId": "jungle-calendar",
+      "sourceName": "Jungle Koh Tao · Island party calendar",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-07T03:31:32.476477+07:00",
       "personallyTested": false
     }
   ]
